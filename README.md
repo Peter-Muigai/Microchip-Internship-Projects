@@ -1,102 +1,278 @@
-Microchip Internship Projects
+# Microchip Internship - Embedded Systems Projects
 
-Overview
+# Overview
 
-This repository contains projects developed during my Microchip internship.
-The projects focus on embedded systems development, microcontroller programming, hardware interfacing, and peripheral control.
+This repository contains projects and practical implementations completed during my Microchip Embedded Systems Internship.
 
-The work involved programming microcontrollers, interfacing electronic components, and developing firmware using Embedded C and Microchip development tools.
+The internship focused on microcontroller programming, embedded software development, hardware interfacing, and understanding the complete embedded system development workflow using Microchip technologies.
 
-Tools & Technologies
+The training covered PIC microcontroller architecture, MPLAB X IDE, Embedded C programming, peripheral configuration, IoT concepts, connectivity technologies, and real-time embedded applications. :contentReference[oaicite:1]{index=1}
 
-- Microcontrollers: Microchip PIC Family
-- Programming Language: Embedded C
-- IDE: MPLAB X IDE
-- Compiler: XC8 Compiler
-- Simulation/Testing: Hardware prototyping and debugging
-- Concepts Covered:
-  - GPIO Programming
-  - Timers
-  - Interrupts
-  - EEPROM Memory
-  - Display Interfacing
-  - Keypad Interfacing
-  - Relay Control
+---
 
- Projects
+# Development Environment
 
-1. LED Control
+## Hardware
 
-Description
-A basic embedded system project demonstrating digital output control using a microcontroller.
+- Microchip PIC Microcontrollers
+- Embedded development boards
+- Electronic components and peripherals
 
-Concepts Practiced
+## Software Tools
+
+- MPLAB X IDE
+- XC8 Compiler
+- MPLAB Code Configurator (MCC)
+- MPLAB Data Visualizer
+
+MCC was used for configuring peripherals and generating embedded C initialization code for Microchip devices. :contentReference[oaicite:2]{index=2}
+
+---
+
+# Internship Training Modules
+
+## 1. PIC16 Microcontroller Architecture
+
+Topics Covered:
+
+- PIC16 MCU architecture
+- Memory organization
+- Instruction set
+- Interrupt system
+- Peripheral overview
+
+Understanding the internal architecture of 8-bit PIC microcontrollers provided the foundation for embedded programming. :contentReference[oaicite:3]{index=3}
+
+---
+
+## 2. MPLAB X IDE Development Environment
+
+Topics Covered:
+
+- Creating Microchip projects
+- Project configuration
+- Device programming
+- Debugging workflow
+- Compiler setup
+
+The course introduced the complete workflow of developing applications using MPLAB X IDE. :contentReference[oaicite:4]{index=4}
+
+---
+
+## 3. PIC16 Application Development Using MCC
+
+Topics Covered:
+
+- GPIO configuration
+- Timers
+- USART communication
+- ADC configuration
+- State machine programming
+- Peripheral initialization
+
+---
+
+# Embedded C Programming
+
+## C Fundamentals
+
+Topics Covered:
+
+- C syntax
+- Variables and data types
+- Functions
+- Control structures
+- Memory concepts
+
+---
+
+## Advanced C Programming
+
+Topics Covered:
+
+- Pointers
+- Structures
+- Header files
+- Modular programming
+- Embedded programming techniques
+
+---
+
+## Data Structures in C
+
+Topics Covered:
+
+- Linked lists
+- Dynamic data handling
+- Efficient data organization
+
+---
+
+## Embedded C Techniques
+
+Topics Covered:
+
+- Function pointers
+- Typedef usage
+- Structure initialization
+- Code optimization techniques
+
+---
+
+# Practical Projects
+
+## LED Control
+
+### Description
+
+A basic embedded system demonstrating control of digital outputs using a PIC microcontroller.
+
+### Concepts
+
 - GPIO configuration
 - Digital output control
-- Delay functions
-- Basic firmware structure
+- Firmware structure
 
- 2. 7-Segment Display
+---
 
-Description
-Interfacing a 7-segment display with a microcontroller to display numerical values.
+# 7-Segment Display
 
- Concepts Practiced
-- Display interfacing
-- Binary/decimal conversion
-- GPIO manipulation
+### Description
 
+Interfacing a 7-segment display to display numerical values.
 
- 3. Button, Keypad & LCD
+### Concepts
 
-Description
-A user input and display interface project combining push buttons, keypad input, and LCD output.
+- Display control
+- Binary conversion
+- Port manipulation
 
- Concepts Practiced
-- Digital input handling
+---
+
+# Button, Keypad and LCD Interface
+
+### Description
+
+A user interface project combining input devices and LCD display output.
+
+### Concepts
+
+- Digital inputs
 - Matrix keypad scanning
 - LCD communication
-- User interface design
+- User interaction
 
+---
 
-4. EEPROM
+# EEPROM Memory
 
-Description
-Implementation of non-volatile memory storage using the microcontroller's EEPROM.
+### Description
 
-Concepts Practiced
-- Memory read/write operations
+Implementation of non-volatile memory storage.
+
+### Concepts
+
+- EEPROM read/write
 - Data persistence
-- EEPROM addressing
+- Memory addressing
 
- 5. Relays, Interrupts & Timers
+---
 
- Description
-A project exploring hardware control using relays together with interrupt and timer-based operations.
+# Relays, Interrupts and Timers
 
-Concepts Practiced
-- Interrupt handling
-- Timer configuration
-- Real-time control
-- Actuator switching
+### Description
 
-Learning Outcomes
+A control system demonstrating actuator switching and real-time event handling.
 
-Through these projects I gained practical experience in:
+### Concepts
 
-- Embedded firmware development
-- Microcontroller architecture
+- Hardware interrupts
+- Timers
+- Relay control
+- Real-time embedded systems
+
+---
+
+# IoT and Connectivity Concepts
+
+## IoT System Design
+
+Topics Covered:
+
+- Connected devices
+- WiFi communication
+- Ethernet
+- TCP/IP basics
+- Cloud communication
+- IoT security concepts
+
+---
+
+## Bluetooth Low Energy (BLE)
+
+Topics Covered:
+
+- BLE fundamentals
+- Wireless communication
+- Embedded connectivity applications
+
+---
+
+## IoT Sensor Node Development
+
+Topics Covered:
+
+- Sensor integration
+- Cloud connectivity
+- Data acquisition
+- IoT monitoring systems
+
+---
+
+# Advanced Embedded Topics
+
+## Motor Control
+
+Topics Covered:
+
+- Digital Signal Controllers (DSC)
+- Brushless DC motors
+- Three-phase motor concepts
+- Motor control fundamentals
+
+---
+
+## Debugging and Data Visualization
+
+Topics Covered:
+
+- Real-time data monitoring
+- MPLAB Data Visualizer
+- Embedded debugging techniques
+
+
+---
+
+# Skills Developed
+
+Through this internship I gained experience in:
+
+- Embedded C programming
+- PIC microcontroller programming
 - Hardware-software integration
 - Peripheral interfacing
-- Debugging embedded systems
-- Writing structured Embedded C programs
+- Interrupt-driven programming
+- Embedded debugging
+- IoT system concepts
+- Microcontroller-based system design
 
-Author
 
-**Peter Muigai**
+# Author
+
+## Peter Muigai
 
 Electrical and Electronics Engineering Student
 
-# Acknowledgements
+# Acknowledgement
 
-Special thanks to the Microchip internship program for providing practical exposure to embedded systems development and microcontroller-based applications.
+Special thanks to Microchip Technology for providing structured training and practical exposure in embedded systems development.
